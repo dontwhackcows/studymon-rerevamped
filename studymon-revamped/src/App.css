@@ -1,1 +1,18 @@
+@font-face{
+  font-family: 'Pixelated';
+  src: url('./assets/pixelated.ttf') format('truetype');
+}
 
+@font-face{
+  font-family: 'gomePixel';
+  src: url('./assets/gomePixel.otf') format('opentype');
+}
+
+h1{
+  color: #6D203B;
+  font-family: 'Pixelated', 'sans-serif';
+}
+p{
+  color: #6D203B;
+  font-family: 'gomePixel', 'sans-serif';
+}
